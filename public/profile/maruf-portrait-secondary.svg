@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="secGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="60%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="badgeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#secGrad)" />
+
+  <!-- Code Matrix Pattern -->
+  <g opacity="0.15" font-family="monospace" font-size="14" fill="#818cf8">
+    <text x="50" y="100">const developer = await initializeArchitect({</text>
+    <text x="70" y="130">name: &quot;Muhammad Maruf&quot;,</text>
+    <text x="70" y="160">stack: [&quot;React&quot;, &quot;Next.js&quot;, &quot;TypeScript&quot;, &quot;Node.js&quot;],</text>
+    <text x="70" y="190">apisIntegrated: 350,</text>
+    <text x="70" y="220">focus: &quot;Scalable Enterprise Architecture &amp; High-Throughput UI&quot;</text>
+    <text x="50" y="250">});</text>
+  </g>
+
+  <!-- Illustration of Modern Engineer at workstation -->
+  <g transform="translate(400, 480)">
+    <!-- Ambient Studio Glow -->
+    <ellipse cx="0" cy="-40" rx="280" ry="180" fill="url(#badgeGlow)" opacity="0.25" filter="blur(30px)" />
+
+    <!-- Laptop base -->
+    <polygon points="-180,140 180,140 220,170 -220,170" fill="#334155" stroke="#64748b" stroke-width="2" />
+    <!-- Laptop screen -->
+    <rect x="-140" y="-30" width="280" height="170" rx="8" fill="#020617" stroke="#475569" stroke-width="3" />
+    <!-- Code on screen -->
+    <rect x="-125" y="-15" width="250" height="140" rx="4" fill="#0f172a" />
+    <line x1="-110" y1="10" x2="-40" y2="10" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+    <line x1="-110" y1="35" x2="30" y2="35" stroke="#a855f7" stroke-width="4" stroke-linecap="round" />
+    <line x1="-110" y1="60" x2="-10" y2="60" stroke="#34d399" stroke-width="4" stroke-linecap="round" />
+    <line x1="-110" y1="85" x2="60" y2="85" stroke="#f43f5e" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Engineer Silhouette working -->
+    <ellipse cx="0" cy="-140" rx="55" ry="65" fill="#f8fafc" />
+    <path d="M -60,-140 C -60,-190 -30,-205 0,-205 C 30,-205 60,-190 60,-140 Z" fill="#0f172a" />
+    <path d="M -110,-40 C -90,-95 -50,-100 0,-100 C 50,-100 90,-95 110,-40 Z" fill="#1e293b" />
+  </g>
+
+  <!-- Info Banner -->
+  <rect x="60" y="740" width="680" height="200" rx="20" fill="rgba(15,23,42,0.85)" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+  <text x="100" y="805" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#ffffff">Muhammad Maruf — Engineering In Practice</text>
+  <text x="100" y="845" font-family="monospace" font-size="15" fill="#cbd5e1">Leading full-stack frontend solutions across Bangladesh &amp; global clients.</text>
+  <text x="100" y="880" font-family="monospace" font-size="14" fill="#a855f7">Transforming complex business logic into high-velocity production apps.</text>
+</svg>

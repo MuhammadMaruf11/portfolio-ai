@@ -1,5 +1,6 @@
-
 {
-  "name": "The Problem Solver Portfolio",
-  "description": "A high-performance, professional portfolio for a Senior Frontend Engineer focused on performance, scalability, and clean code."
+  "name": "Muhammad Maruf - Full-Stack Developer & CMS",
+  "description": "Portfolio and CMS platform for Muhammad Maruf, Frontend-focused Full-Stack Web & Mobile Application Developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

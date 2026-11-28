@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-surface-raised: var(--surface-raised);
+  --color-foreground: var(--foreground);
+  --color-foreground-muted: var(--foreground-muted);
+  --color-foreground-subtle: var(--foreground-subtle);
+  --color-border: var(--border);
+  --color-border-subtle: var(--border-subtle);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-subtle: var(--accent-subtle);
+  --color-accent-foreground: var(--accent-foreground);
+
+  /* Project Atmosphere Soft Surface Tokens */
+  --color-sage-surface: var(--sage-surface);
+  --color-sage-border: var(--sage-border);
+  --color-sage-text: var(--sage-text);
+
+  --color-ocean-surface: var(--ocean-surface);
+  --color-ocean-border: var(--ocean-border);
+  --color-ocean-text: var(--ocean-text);
+
+  --color-terracotta-surface: var(--terracotta-surface);
+  --color-terracotta-border: var(--terracotta-border);
+  --color-terracotta-text: var(--terracotta-text);
+
+  --color-lavender-surface: var(--lavender-surface);
+  --color-lavender-border: var(--lavender-border);
+  --color-lavender-text: var(--lavender-text);
+
+  --color-amber-surface: var(--amber-surface);
+  --color-amber-border: var(--amber-border);
+  --color-amber-text: var(--amber-text);
+}
+
+:root {
+  /* Core Neutrals - Warm Editorial Linen / Ivory with warm depth */
+  --background: #FAF7F2;
+  --surface: #FFFFFF;
+  --surface-subtle: #F3EFE9;
+  --surface-raised: #FFFFFF;
+  --foreground: #181A20;
+  --foreground-muted: #525866;
+  --foreground-subtle: #798092;
+  --border: #E5DFD5;
+  --border-subtle: #EDE7DD;
+
+  /* Primary, Secondary & Accent - Logo & Brand Tokens */
+  --primary: #0284C7;
+  --primary-foreground: #FFFFFF;
+  --secondary: #0F172A;
+  --secondary-foreground: #FFFFFF;
+  --accent: #0284C7;
+  --accent-subtle: #E0F2FE;
+  --accent-foreground: #0369A1;
+
+  /* Soft Color Surfaces - 15% harmonious atmospheric palettes */
+  --sage-surface: #EEF5F1;
+  --sage-border: #CFE2D5;
+  --sage-text: #285F3F;
+
+  --ocean-surface: #EFF5FA;
+  --ocean-border: #D1E1EF;
+  --ocean-text: #26577D;
+
+  --terracotta-surface: #FAF2EC;
+  --terracotta-border: #F4DCD1;
+  --terracotta-text: #9E4525;
+
+  --lavender-surface: #F5F1F9;
+  --lavender-border: #E1D9EB;
+  --lavender-text: #594672;
+
+  --amber-surface: #F9F4EA;
+  --amber-border: #EBDFC7;
+  --amber-text: #7C5F26;
+}
+
+/* Dark Mode - Architectural Midnight Obsidian with rich depth */
+.dark,
+[data-theme="dark"] {
+  --background: #0D0F14;
+  --surface: #141720;
+  --surface-subtle: #1B202B;
+  --surface-raised: #232938;
+  --foreground: #EFF2F6;
+  --foreground-muted: #9BA3B3;
+  --foreground-subtle: #676F82;
+  --border: #262D3D;
+  --border-subtle: #1D2330;
+
+  --primary: #38BDF8;
+  --primary-foreground: #082F49;
+  --secondary: #1E293B;
+  --secondary-foreground: #F8FAFC;
+  --accent: #38BDF8;
+  --accent-subtle: #0C283F;
+  --accent-foreground: #BAE6FD;
+
+  --sage-surface: #132218;
+  --sage-border: #213727;
+  --sage-text: #78C994;
+
+  --ocean-surface: #122130;
+  --ocean-border: #1E354D;
+  --ocean-text: #79B3E2;
+
+  --terracotta-surface: #281B16;
+  --terracotta-border: #422B23;
+  --terracotta-text: #E58766;
+
+  --lavender-surface: #1E1727;
+  --lavender-border: #332742;
+  --lavender-text: #BBA0DE;
+
+  --amber-surface: #221E14;
+  --amber-border: #3A3221;
+  --amber-text: #DFBD77;
+}
+
+/* Base Body Styles */
+html {
+  color-scheme: light dark;
+  scroll-behavior: smooth;
+}
+
+html.dark,
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Ambient subtle background glow animation */
+@keyframes floatGlowSlow {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -25px) scale(1.08);
+  }
+  66% {
+    transform: translate(-25px, 20px) scale(0.95);
+  }
+}
+
+@keyframes pulseBorder {
+  0%, 100% {
+    border-color: var(--border);
+  }
+  50% {
+    border-color: var(--accent);
+  }
+}
+
+.animate-float-slow {
+  animation: floatGlowSlow 14s ease-in-out infinite alternate;
+}
+
+.animate-float-delayed {
+  animation: floatGlowSlow 18s ease-in-out infinite alternate-reverse;
+  animation-delay: -5s;
+}
+
+@keyframes floatBadgeAnim {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes pulseGlowRing {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(2, 132, 199, 0.5);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 14px rgba(2, 132, 199, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(2, 132, 199, 0);
+  }
+}
+
+.animate-float-badge {
+  animation: floatBadgeAnim 4s ease-in-out infinite;
+}
+
+.animate-float-badge-delayed {
+  animation: floatBadgeAnim 4.5s ease-in-out infinite;
+  animation-delay: -2s;
+}
+
+.animate-pulse-ring {
+  animation: pulseGlowRing 2.8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--foreground-subtle);
+}
